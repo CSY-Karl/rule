@@ -7,6 +7,7 @@ DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,ip.nodeget.com
 DOMAIN-SUFFIX,cmscc.cc
 DOMAIN-SUFFIX,hyundaicard.com
+DOMAIN-KEYWORD,audiences
 
 
 # IP 直连
@@ -21,4 +22,3 @@ DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,ip.nodeget.com
 DOMAIN-SUFFIX,ddns.oray.com
 DOMAIN-SUFFIX,ip.3322.net
-DOMAIN-SUFFIX,audiences.me
