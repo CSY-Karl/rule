@@ -22,8 +22,6 @@ IP-CIDR,10.88.0.0/24,no-resolve
 IP-CIDR,192.168.2.0/24,no-resolve
 
 # 微信 / DDNS 直连
-DOMAIN,qyapi.weixin.qq.com
 DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,ip.nodeget.com
 DOMAIN-SUFFIX,ddns.oray.com
 DOMAIN-SUFFIX,ip.3322.net
