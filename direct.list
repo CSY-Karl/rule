@@ -9,6 +9,11 @@ DOMAIN-SUFFIX,cmscc.cc
 DOMAIN-SUFFIX,hyundaicard.com
 DOMAIN-KEYWORD,audiences
 DOMAIN-KEYWORD,m-team
+DOMAIN-SUFFIX,nxonearth.com
+DOMAIN-SUFFIX,naiixi.com
+DOMAIN-SUFFIX,to.iix.im
+DOMAIN-KEYWORD,razer
+DOMAIN-SUFFIX,rzr.to
 
 # IP 直连
 IP-CIDR,211.253.31.4/32,no-resolve
